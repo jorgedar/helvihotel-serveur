@@ -1,0 +1,31 @@
+
+# Configuration locale et secrets
+/backend/config/config_db.php
+.env
+.env.*
+!.env.example
+
+# Dépendances Composer
+/backend/vendor/
+
+# Logs et fichiers générés
+/backend/storage/logs/*
+!/backend/storage/logs/.gitkeep
+
+# Fichiers uploadés
+/backend/storage/uploads/*
+!/backend/storage/uploads/.gitkeep
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.cache
+
+# Système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
